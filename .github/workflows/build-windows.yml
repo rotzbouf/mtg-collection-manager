@@ -111,7 +111,7 @@ jobs:
             desktop/app.py
 
       - name: Upload to release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: dist/mtg-collection-manager-windows.exe
           tag_name: ${{ github.ref_name }}
