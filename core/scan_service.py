@@ -13,6 +13,7 @@ from typing import TYPE_CHECKING, Optional
 from core.sanitize import sanitize_text
 
 if TYPE_CHECKING:
+    from core.scanner.debug import ScanTrace
     from core.scryfall import ScryfallClient
 
 logger = logging.getLogger(__name__)
@@ -38,7 +39,7 @@ def _run_ocr_sync(image_bytes: bytes) -> tuple[Optional[str], dict]:
 
 def _run_ocr_sync_traced(
     image_bytes: bytes,
-) -> tuple[Optional[str], dict, "sc.ScanTrace"]:
+) -> tuple[Optional[str], dict, "ScanTrace"]:
     """Like _run_ocr_sync but activates a shared ScanTrace for the whole call."""
     from core import scanner as sc
     from core.scanner.debug import _current_trace, ScanTrace, SCAN_DEBUG_LOG
