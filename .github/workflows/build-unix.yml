@@ -25,14 +25,14 @@ jobs:
           python-version: '3.12'
 
       - name: Cache pip packages
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cache/pip
           key: pip-linux-${{ hashFiles('deps/requirements.txt') }}
           restore-keys: pip-linux-
 
       - name: Cache Nuitka
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cache/Nuitka
           key: nuitka-linux-py312-${{ hashFiles('core/**/*.py', 'desktop/**/*.py', 'server/**/*.py', 'cogs/**/*.py') }}
@@ -132,14 +132,14 @@ jobs:
           python-version: '3.12'
 
       - name: Cache pip packages
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/Library/Caches/pip
           key: pip-macos-${{ hashFiles('deps/requirements.txt') }}
           restore-keys: pip-macos-
 
       - name: Cache Nuitka
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/Library/Caches/Nuitka
           key: nuitka-macos-py312-${{ hashFiles('core/**/*.py', 'desktop/**/*.py', 'server/**/*.py', 'cogs/**/*.py') }}
