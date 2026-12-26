@@ -10,7 +10,9 @@ from PyQt6.QtWidgets import (
 )
 from PyQt6.QtCore import Qt, QTimer
 from PyQt6.QtGui import QColor
-from qasync import asyncSlot, asyncWrap
+from qasync import asyncWrap
+
+from desktop.async_slot import asyncSlot
 
 from core.i18n import _
 

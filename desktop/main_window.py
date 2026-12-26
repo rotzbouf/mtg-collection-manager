@@ -9,7 +9,7 @@ from PyQt6.QtWidgets import (
     QPushButton, QStackedWidget, QLabel, QSizePolicy, QTabWidget,
 )
 from PyQt6.QtCore import Qt, QTimer
-from qasync import asyncSlot
+from desktop.async_slot import asyncSlot
 
 from core.scryfall import ScryfallRateLimited
 

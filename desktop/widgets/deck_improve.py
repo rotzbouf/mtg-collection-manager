@@ -20,7 +20,7 @@ from PyQt6.QtWidgets import (
 )
 from PyQt6.QtCore import Qt, QTimer
 from PyQt6.QtGui import QColor, QFont, QPixmap
-from qasync import asyncSlot
+from desktop.async_slot import asyncSlot
 
 from desktop.utils import display_name, async_pixmap
 from core.i18n import _

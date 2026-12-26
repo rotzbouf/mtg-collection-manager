@@ -15,7 +15,9 @@ from PyQt6.QtWidgets import (
 )
 from PyQt6.QtCore import Qt, QProcess, QProcessEnvironment
 from PyQt6.QtWidgets import QDialog
-from qasync import asyncSlot, asyncWrap
+from qasync import asyncWrap
+
+from desktop.async_slot import asyncSlot
 
 import core.config as cfg
 from core.i18n import _, get_available as _i18n_available, get_lang as _i18n_get_lang

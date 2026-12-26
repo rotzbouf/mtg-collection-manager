@@ -12,7 +12,7 @@ from PyQt6.QtWidgets import (
 from PyQt6.QtCore import Qt, pyqtSignal
 from PyQt6.QtGui import QPixmap, QPainter
 from PyQt6.QtSvg import QSvgRenderer
-from qasync import asyncSlot
+from desktop.async_slot import asyncSlot
 
 from desktop.utils import display_name, lang_flag, format_price, scale_pixmap, async_pixmap, async_pixmap_back
 from core.i18n import _

@@ -11,7 +11,9 @@ from PyQt6.QtWidgets import (
     QApplication, QFrame,
 )
 from PyQt6.QtCore import Qt, QTimer
-from qasync import asyncSlot, asyncWrap
+from qasync import asyncWrap
+
+from desktop.async_slot import asyncSlot
 
 from core.i18n import _
 from desktop.utils import display_name, lang_flag, format_price
