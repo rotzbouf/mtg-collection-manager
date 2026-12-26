@@ -41,6 +41,37 @@ class ImportTest(unittest.TestCase):
         self.assertEqual(failures, [], "\n" + "\n".join(failures))
 
 
+class AsyncSlotTest(unittest.TestCase):
+    """The app awaits its own slots, so calling one must return the task."""
+
+    def test_slot_is_awaitable_and_drops_extra_signal_arguments(self):
+        import asyncio
+
+        sys.path.insert(0, ROOT)
+        from PyQt6.QtCore import QObject, pyqtSignal
+        from desktop.async_slot import asyncSlot
+
+        calls = []
+
+        class Demo(QObject):
+            fired = pyqtSignal(bool)
+
+            @asyncSlot()
+            async def slot(self):
+                calls.append("slot")
+                return 42
+
+        async def run():
+            demo = Demo()
+            self.assertEqual(await demo.slot(), 42)
+            demo.fired.connect(demo.slot)
+            demo.fired.emit(True)
+            await asyncio.sleep(0.01)
+
+        asyncio.run(run())
+        self.assertEqual(calls, ["slot", "slot"])
+
+
 class DesktopStartupTest(unittest.TestCase):
     def test_desktop_app_starts(self):
         env = dict(os.environ, QT_QPA_PLATFORM="offscreen")

@@ -14,7 +14,7 @@ from PyQt6.QtWidgets import (
 )
 from PyQt6.QtCore import Qt, QTimer, QMimeData, pyqtSignal
 from PyQt6.QtGui import QPixmap, QDragEnterEvent, QDropEvent, QImage, QKeySequence
-from qasync import asyncSlot
+from desktop.async_slot import asyncSlot
 
 from core.i18n import _
 from desktop.utils import display_name, lang_flag, format_price

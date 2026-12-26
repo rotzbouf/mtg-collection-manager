@@ -35,7 +35,7 @@ from PyQt6.QtWidgets import (
     QVBoxLayout,
     QWidget,
 )
-from qasync import asyncSlot
+from desktop.async_slot import asyncSlot
 
 from desktop.utils import display_name, format_price, lang_flag, RARITY_COLORS
 from desktop.widgets.card_detail import CardDetailPanel

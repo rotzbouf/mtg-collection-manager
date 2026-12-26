@@ -15,7 +15,7 @@ from PyQt6.QtWidgets import (
 )
 from PyQt6.QtCore import Qt, QTimer
 from PyQt6.QtGui import QColor, QFont
-from qasync import asyncSlot
+from desktop.async_slot import asyncSlot
 
 from core.i18n import _
 from desktop.utils import CONDITIONS, display_name, lang_flag, format_price

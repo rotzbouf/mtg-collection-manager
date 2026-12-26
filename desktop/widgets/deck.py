@@ -14,7 +14,7 @@ from PyQt6.QtWidgets import (
 from PyQt6.QtCore import Qt, QTimer
 from PyQt6.QtGui import QGuiApplication
 from desktop.utils import color_identity_icon
-from qasync import asyncSlot
+from desktop.async_slot import asyncSlot
 from core.i18n import _
 
 

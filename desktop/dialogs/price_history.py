@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from PyQt6.QtWidgets import QDialog, QVBoxLayout, QLabel, QDialogButtonBox
 from PyQt6.QtCore import Qt
-from qasync import asyncSlot
+from desktop.async_slot import asyncSlot
 
 import matplotlib
 matplotlib.use("QtAgg")
