@@ -7,6 +7,6 @@ numpy>=2.5.5
 opencv-python-headless>=5.1.0.95
 matplotlib>=3.11.2
 PyQt6>=6.12.1
-qasync>=0.28.0
+qasync>=0.29.1
 # easyocr/torch intentionally excluded — Tesseract handles OCR and avoids a
 # ~1 GB download (torch + scipy + scikit-image + shapely cascade).
